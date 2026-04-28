@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>petal - Ariana Grande</title>
+    <style>
+        :root {
+            --bg-dark: #0a0a0a;
+            --text-light: #ffffff;
+            --gray-text: #b0b0b0;
+            --border-gray: #222;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: 'Times New Roman', serif; /* Fonte serifada para o estilo do álbum */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border-gray);
+        }
+
+        .hero-banner {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .hero-image {
+            width: 100%;
+            border-radius: 4px;
+            filter: grayscale(100%) contrast(110%);
+        }
+
+        .album-description {
+            max-width: 700px;
+            text-align: center;
+            margin: 40px 20px;
+            padding: 20px;
+            font-style: italic;
+            border: 1px solid var(--border-gray);
+        }
+
+        h2 {
+            font-weight: normal;
+            letter-spacing: 2px;
+            text-transform: lowercase;
+            border-bottom: 1px solid var(--border-gray);
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .tracklist {
+            width: 100%;
+            max-width: 500px;
+            margin-bottom: 60px;
+        }
+
+        .track {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 10px;
+            border-bottom: 1px solid #1a1a1a;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+
+        .track:hover {
+            background-color: #111;
+            color: var(--gray-text);
+        }
+
+        .shop-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            width: 90%;
+            max-width: 800px;
+            margin-bottom: 50px;
+        }
+
+        .product-card {
+            text-align: left;
+            font-size: 0.8rem;
+        }
+
+        .product-card img {
+            width: 100%;
+            background-color: #111;
+            margin-bottom: 10px;
+        }
+
+        .btn-shop {
+            background: white;
+            color: black;
+            padding: 8px 25px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div style="font-size: 1.5rem;">ariana grande</div>
+    </header>
+
+    <div class="hero-banner">
+        <div style="height: 400px; background: #111; display: flex; align-items: center; justify-content: center; border: 1px solid #222;">
+            <h1 style="font-style: italic; font-weight: normal; font-size: 4rem;">petal</h1>
+        </div>
+    </div>
+
+    <section class="album-description">
+        <p>“petal” é um registro sobre cura e o que floresce no escuro. Explore as 12 faixas e mergulhe na nova era antes do lançamento oficial em 31 de julho.</p>
+    </section>
+
+    <h2>tracklist</h2>
+    <div class="tracklist">
+        <div class="track"><span>01. chamomile</span><span>2:45</span></div>
+        <div class="track"><span>02. petal (title track)</span><span>3:12</span></div>
+        <div class="track"><span>03. porcelain bones</span><span>3:01</span></div>
+        <div class="track"><span>04. cracks in the wall</span><span>2:58</span></div>
+        <div class="track"><span>05. soft resilience</span><span>3:30</span></div>
+        <div class="track"><span>06. moonlight garden</span><span>4:05</span></div>
+        <div class="track"><span>07. heavy clouds</span><span>3:15</span></div>
+        <div class="track"><span>08. wildflower</span><span>2:50</span></div>
+        <div class="track"><span>09. root system</span><span>3:42</span></div>
+        <div class="track"><span>10. morning dew</span><span>3:08</span></div>
+        <div class="track"><span>11. rebirth</span><span>3:55</span></div>
+        <div class="track"><span>12. the afterglow</span><span>4:10</span></div>
+    </div>
+
+    <h2>petal music</h2>
+    <div class="shop-preview">
+        <div class="product-card">
+            <div style="height: 150px; background: #151515;"></div>
+            <p>petal cloudy gray vinyl<br><strong>$32.99</strong></p>
+        </div>
+        <div class="product-card">
+            <div style="height: 150px; background: #151515;"></div>
+            <p>petal translucent white lp<br><strong>$32.99</strong></p>
+        </div>
+        <div class="product-card">
+            <div style="height: 150px; background: #151515;"></div>
+            <p>petal standard cd<br><strong>$13.99</strong></p>
+        </div>
+    </div>
+
+    <a href="#" class="btn-shop">shop all</a>
+
+    <footer style="margin: 60px 0; font-size: 0.7rem; color: #444;">
+        &copy; 2026 ARIANA GRANDE-BUTERA. ALL RIGHTS RESERVED.
+    </footer>
+
+</body>
+</html>
